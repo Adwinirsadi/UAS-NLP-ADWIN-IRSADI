@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+.env
+models/*
+!models/.gitkeep
+data/*
+!data/.gitkeep
+reports/*
+!reports/.gitkeep
+*.ipynb_checkpoints/
+.vscode/
+.idea/
+*.json
+*.zip
+*.tar.gz
+checkpoint-*/
